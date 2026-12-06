@@ -85,26 +85,10 @@
                      data-attr-btn_index="it_index + 1"
                      class="equip-button img-button button-default-color">
                   <div class="label">
-                    <span data-if="ServerProtocol() >= 226">
-                      <span data-class-hidden="WardrobeSaveLoadModel.IsSaveUi"
-                            data-rml="ToRMLText(Localize('[WARDROBE_LOAD_UI_BTN]')) + ' ' + (it_index + 1)"/>
-                      <span data-class-hidden="!WardrobeSaveLoadModel.IsSaveUi"
-                            data-rml="ToRMLText(Localize('[WARDROBE_SAVE_UI_BTN]')) + ' ' + (it_index + 1)"/>
-                    </span>
-                    <span data-if="ServerProtocol() &lt; 226">
-                      <span data-if="it_index == 0">
-                        <span data-class-hidden="WardrobeSaveLoadModel.IsSaveUi"
-                              data-rml="ToRMLText(Localize('[WARDROBE_LOAD_UI_BTN_1]'))"/>
-                        <span data-class-hidden="!WardrobeSaveLoadModel.IsSaveUi"
-                              data-rml="ToRMLText(Localize('[WARDROBE_SAVE_UI_BTN_1]'))"/>
-                      </span>
-                      <span data-if="it_index == 1">
-                        <span data-class-hidden="WardrobeSaveLoadModel.IsSaveUi"
-                              data-rml="ToRMLText(Localize('[WARDROBE_LOAD_UI_BTN_2]'))"/>
-                        <span data-class-hidden="!WardrobeSaveLoadModel.IsSaveUi"
-                              data-rml="ToRMLText(Localize('[WARDROBE_SAVE_UI_BTN_2]'))"/>
-                      </span>
-                    </span>
+                    <span data-class-hidden="WardrobeSaveLoadModel.IsSaveUi"
+                          data-rml="ToRMLText(Localize('[WARDROBE_LOAD_UI_BTN]')) + ' ' + (it_index + 1)"/>
+                    <span data-class-hidden="!WardrobeSaveLoadModel.IsSaveUi"
+                          data-rml="ToRMLText(Localize('[WARDROBE_SAVE_UI_BTN]')) + ' ' + (it_index + 1)"/>
                   </div>
                 </div>
               </td>
@@ -116,14 +100,18 @@
             </tr>
           </table>
           <div data-if="PresetItem.Locked" class="slot-blocker">
-            <div class="button-container">
-              <div onclick="OnEvent(event, 'WardrobeSaveLoad.PurchaseSlot')"
-                   class="purchase-button img-button button-green-color">
-                <div class="label">
-                  <span data-rml="ToRMLText(Localize('[WARDROBE_PURCHASE_SLOT_BTN]'))"/>
-                </div>
+            <div class="button-container"/>
+            <div onclick="OnEvent(event, 'WardrobeSaveLoad.PurchaseSlot')"
+                 class="purchase-button img-button button-green-color"
+                 data-class-disabled="WardrobeSaveLoadModel.PurchaseDisabled"
+                 data-if="it_index == WardrobeSaveLoadModel.UnlockedPresetCount">
+              <div class="label">
+                <span data-rml="ToRMLText(Localize('[WARDROBE_PURCHASE_SLOT_BTN]') + ' ' + WardrobeSaveLoadModel.IapPrice)"/>
               </div>
             </div>
+            <span class="unlock-prev-text" 
+                  data-if="it_index &gt; WardrobeSaveLoadModel.UnlockedPresetCount"
+                  data-rml="ToRMLText(Localize('[WARDROBE_PURCHASE_PREVIOUS_SLOT_TEXT]'))"/>
           </div>
         </div>
         <div id="back-button" onclick="OnEvent(event, 'WardrobeSaveLoad.OnBack')" class="img-button button-default-color">

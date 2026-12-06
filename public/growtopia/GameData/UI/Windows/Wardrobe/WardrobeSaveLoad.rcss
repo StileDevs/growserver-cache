@@ -67,12 +67,17 @@
     margin: auto;
     border-radius: 10dp;
     background-color: rgba(36,94,112,210);
+    position: relative;
+    display: block;
 }
 
-.table-holder .slot-blocker .button-container .purchase-button {
-    margin: 45% auto auto auto;
-    display: block;
-    width: 225dp;
+.table-holder .slot-blocker .purchase-button,
+.table-holder .slot-blocker .unlock-prev-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
 }
 
 .full-width-table {

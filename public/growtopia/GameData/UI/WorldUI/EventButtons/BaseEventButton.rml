@@ -37,6 +37,33 @@
                 </div>
             </div>
         </div>
+        
+        <div data-if="buttonData.buttonTemplate == 'EventButtonWithTimer'">
+            <div data-attr-class="'state' + (buttonData.buttonState + ((buttonData.buttonState == 0) ? 1 : 0))">
+                <div class="event_button_body">
+                    <div data-attr-class="buttonData.buttonClass">
+        
+                       <div class="timerbuttonrays"/>
+                       <div class="iconimage"/>
+                       <div class="textbackground">
+                               <Timer data-attr-end-epoch="buttonData.endTime" sec-post-1m="true">
+                                 <active>
+                                   <span class="timerlabel">Ends In</span>
+                                   <timertext class="color_pinky_purple timerlabel"/>
+                                 </active>
+                                 <expired class="timerlabel">Ended!</expired>
+                               </Timer>
+                       </div>
+        
+                        <div class="notification_circle" data-visible="buttonData.notification > 0">
+        					<div class="notification_text" data-visible="buttonData.notification > 1">{{buttonData.notification}}</div>
+        				</div>
+        				<div class="notification_exclamation" data-visible="buttonData.notification < 0"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
 
         <div id="FtueTaskButton" data-if="buttonData.buttonTemplate == 'FTUEButton'" onclick="onFtuePanelShown(document)">
             <div data-event-click="buttonData.buttonState = ((buttonData.buttonState == 1 || buttonData.buttonState == 3) ? buttonData.buttonState - 1 : buttonData.buttonState + 1);"

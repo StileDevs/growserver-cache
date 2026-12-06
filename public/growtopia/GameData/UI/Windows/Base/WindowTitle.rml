@@ -11,6 +11,7 @@
             <div class="title-text font-title label">
                 {{TitleInfo.Text}}
             </div>
+            <div class="window-title-subtitle label" data-rml="TitleInfo.Subtitle" data-class-hidden="len(TitleInfo.Subtitle) == 0" />
         </div>
     </body>
 </template>

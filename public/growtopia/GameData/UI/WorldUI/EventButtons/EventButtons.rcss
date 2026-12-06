@@ -1084,3 +1084,51 @@
 .halloween .label {
     margin-top: 43dp;
 }
+
+/*-------------------------------------------------------------------------------*/
+/*--------------           Nightmarket event button             --------------*/
+
+.event_item .night_market {
+    	display: block;
+    	width: 80dp;
+    	height: 80dp;
+    	decorator: image(interface/large/gui_sales_man_bg.rttex);
+        align-items: center;
+    	pointer-events: none;
+}
+
+.event_item .night_market .timerbuttonrays {
+    width: 80dp;
+    height: 80dp;
+	display: block;
+    decorator: image(interface/large/gui_sales_man_glow.rttex);
+    animation: 3s fade-in-out infinite;
+}
+
+.event_item .night_market .iconimage {
+
+    width: 65%;
+    height: 65%;
+
+    margin-top: -93%;
+    margin-left: 17%;
+    decorator: image(interface/large/gui_sales_man_icon.rttex);
+}
+
+.night_market .textbackground {
+
+    margin:-14dp auto;
+    background-color: rgba(186, 95, 182, 255);
+    width: 64dp;
+    height: 32dp;
+}
+
+.timerlabel {
+        display: block;
+        
+        font-size: 12dp;
+        line-height: 14dp;
+        font-effect: shadow(1dp 1dp black);
+        text-align: center;
+        width: 100%;
+}

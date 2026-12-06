@@ -22,7 +22,15 @@
         line-height: 60dp;
     }
 
+    #window-title .window-title-subtitle.hidden,
+    #window-title .window-title-subtitle {
+        color: rgba(255, 255, 255, 160);
+        display: block;
+        margin-left: 8dp;
+        line-height: 60dp;
+    }
+
     #window-title.hidden,
-    #window-title .title-icon.hidden {
+    #window-title .title-icon.hidden{
         display: none;
     }

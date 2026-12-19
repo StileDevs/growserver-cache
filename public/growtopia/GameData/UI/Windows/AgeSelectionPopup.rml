@@ -1,0 +1,43 @@
+<rml>
+    <head>
+        <title>AgeSelectionPopup</title>
+        <link type="text/template" href="Base/BasePopup.rml" />
+        <link type="text/rcss" href="Base/WindowTitle.rcss" />
+        <link type="text/rcss" href="AgeSelectionPopup.rcss" />
+    
+        <script lang="text/lua">
+            function onAgeChanged(event, document)
+                local text = document:GetElementById("current_age")
+                local value = math.floor(event.parameters.value)
+                if text ~= nil then
+                    text.inner_rml = value
+                end
+            end
+        </script>
+    </head>
+    <body template="BasePopup" class="show-scrollbar wondow-content-full wondow-content-horizontal">
+        <div data-model="AgeInfoModel" id="ageselection-popup" class="font-content">
+            <p>
+                  {{Localize('[age_screen_top_text]')}}
+            </p>
+            
+            <div class="slider-panel">
+                <div class="label">
+                    {{Localize('[age_screen_select_text]')}}<span id="current_age" class="label">0</span>
+                </div>
+                <div class="slaider-descr label">
+                    <span class="label">0</span>
+                    <span class="label">{{Localize('[age_screen_age_text]')}}</span>
+                    <span class="label">25+</span>
+                </div>
+                <input id="age_slider" class="slider" type="range" data-value="AgeInfoModel.CurrentAge" min="0" max="25" step="1" orientation="horizontal" onchange="onAgeChanged(event, document)" />
+            </div>
+            <div class="top-padding buttons-panel" >
+                    <div onclick="OnEvent(event, 'ageselection.OnAccept')" class="button button-green-color"
+                    data-class-disabled="AgeInfoModel.CurrentAge == 0">
+                        <span class="label">{{Localize('[age_screen_confirm_button]')}}</span>
+                    </div>
+            </div>
+        </div>
+    </body>
+</rml>

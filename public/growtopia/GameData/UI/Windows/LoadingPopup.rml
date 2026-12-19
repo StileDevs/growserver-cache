@@ -1,0 +1,28 @@
+<rml>
+    <head>
+        <title>AgeSelectionPopup</title>
+        <link type="text/template" href="Base/BasePopup.rml" />
+        <link type="text/rcss" href="Base/WindowTitle.rcss" />
+        <link type="text/rcss" href="LoadingPopup.rcss" />
+	<link type="text/template" href="Templates/CircularLoader.rml" />
+    </head>
+    <body template="BasePopup" id="loading-popup" class="show-scrollbar wondow-content-full wondow-content-horizontal">
+        <div data-model="LoadingPopupModel" class="font-content">
+            <div class="loader-holder" data-class-hidden="LoadingPopupModel.DisplayButton">
+                  <template src="CircularLoader"/>
+            </div>
+
+            <div class="message" data-rml="ToRMLText(LoadingPopupModel.Text)" />
+
+            <div data-class-hidden="!LoadingPopupModel.DisplayButton">
+                <div class="buttons-panel">
+                    <div onclick="OnEvent(event, 'LoadingPopup.OnButtonClick')"
+                         data-attr-class="'button ' + (len(LoadingPopupModel.Button.Style) == 0 ? ' button-default-color ' : LoadingPopupModel.Button.Style)"
+                    >
+                        <span class="label">{{LoadingPopupModel.Button.Text}}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</rml>

@@ -1,0 +1,56 @@
+.window {
+    max-width: 70vw;
+    width: 450dp;
+    min-width: 300dp;
+}
+
+.window .window-close-button {
+    display: none;
+}
+
+.window .bg {
+    overflow-y: auto;
+}
+
+/* do not show dark background */
+#loading-popup.show-window .black-bg {
+    opacity: 0;
+}
+
+#loading-popup .loader-holder
+{
+    margin-top: 20dp;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20dp;
+    width: 50dp;
+    height: 50dp;
+}
+
+#loading-popup .loader-holder .loader
+{
+    width: 50dp;
+    height: 50dp;
+}
+
+#loading-popup .message
+{
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20dp;
+}
+
+#loading-popup .buttons-panel {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 36dp;
+        column-gap: 20dp;
+}
+
+#loading-popup .buttons-panel .button {
+    min-width: 150dp;
+}
+
+

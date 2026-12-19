@@ -283,23 +283,14 @@
         position: relative;
     }
 
-.crazy_jim_panel {
-    display: flex;
-    flex-direction: row;
-    gap: 4dp;
-    align-items: flex-start;
-    width: 100%;
+/* Crazy Jim image: only shown in `.chat_padding.crazy_jim` rows (see below) */
+.jim-image {
+    display: none;
+    min-width: 48dp;
+    width: 48dp;
+    height: 48dp;
+    decorator: image(interface/tutorial/tut_npc.rttex);
 }
-
-    #image {
-        min-width: 48dp;
-        width: 48dp;
-        height: 48dp;
-        decorator: image(interface/tutorial/tut_npc.rttex);
-    }
-
-    #text {
-    }
 
 
 .input-panel {
@@ -412,6 +403,7 @@
 }
 
     #log-content {
+        display: block;
         background-color: rgba(39,125,159,170);
 
         width: 100%;
@@ -422,7 +414,7 @@
         padding-left: 2dp;
     }
 
-    #text-line {
+    .text-line {
         padding: 2dp 2dp 2dp 2dp;
         margin-top: -1dp;
 }
@@ -510,6 +502,25 @@
         display: block;
         background-color: rgba(0, 0, 0, 16);
     }
+
+    /* Crazy Jim message row: the image shows to the left of the text.
+       Must stay after `.chat_padding.alternate` so its display wins on odd rows. */
+    .chat_padding.crazy_jim {
+        display: flex;
+        flex-direction: row;
+        gap: 4dp;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+        .chat_padding.crazy_jim .jim-image {
+            display: block;
+        }
+
+        .chat_padding.crazy_jim .text-line {
+            padding: 0dp;
+            margin-top: 0dp;
+        }
 
 .docked_style_chat.chat_region {
     flex-direction: column;

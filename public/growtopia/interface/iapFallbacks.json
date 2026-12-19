@@ -518,5 +518,45 @@
     "currency_sigle": "$ USD",
     "currency_iso": "USD",
     "price": "9.99"
+  },
+  {
+    "id": "rt_grope_generic_bundle13",
+    "type": "consumable",
+    "title": "rt_grope_generic_bundle13",
+    "tier": "5",
+    "currency": "1",
+    "currency_sigle": "$ USD",
+    "currency_iso": "USD",
+    "price": "4.99"
+  },
+  {
+    "id": "rt_grope_generic_bundle14",
+    "type": "consumable",
+    "title": "rt_grope_generic_bundle14",
+    "tier": "10",
+    "currency": "1",
+    "currency_sigle": "$ USD",
+    "currency_iso": "USD",
+    "price": "9.99"
+  },
+  {
+    "id": "rt_grope_generic_bundle15",
+    "type": "consumable",
+    "title": "rt_grope_generic_bundle15",
+    "tier": "15",
+    "currency": "1",
+    "currency_sigle": "$ USD",
+    "currency_iso": "USD",
+    "price": "14.99"
+  },
+  {
+    "id": "rt_grope_generic_bundle16",
+    "type": "consumable",
+    "title": "rt_grope_generic_bundle16",
+    "tier": "50",
+    "currency": "1",
+    "currency_sigle": "$ USD",
+    "currency_iso": "USD",
+    "price": "49.99"
   }
 ]

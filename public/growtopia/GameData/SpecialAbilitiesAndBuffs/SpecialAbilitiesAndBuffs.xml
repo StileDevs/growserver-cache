@@ -181,6 +181,7 @@
 		<Set name="icon">"ITEM_ID_DUNGEON_ABILITY_BERSERKER"</Set>
 		<Set name="buffsPopupDescription">"Massive increase to damage at the cost of reducing the player's max health."</Set>
 		<Set name="description">"`2+100 Dmg`` `4-250 HP``"</Set>
+		<Set name="minHealthRequired">251</Set>
 		<SubBuffs>BerserkerDamageUp,BerserkerHealthDown</SubBuffs>
 	</Buff>
 

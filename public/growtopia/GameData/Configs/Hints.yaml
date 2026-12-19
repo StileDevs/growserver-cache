@@ -84,13 +84,13 @@ Hints:
     - Find a friend.
     - Consume the `2Deluxe Winterfest Cracker`` with your friend to get your prize.
 - Id: Calendar
-  Icon: ITEM_ID_WINTERFEST_CALENDAR_2025
+  Icon: ITEM_ID_WINTERFEST_CALENDAR_2026
   Info: |
-    - Buy a `2Winterfest Calendar - 2025`` from the store.
-    - Build the `2Winterfest Calendar - 2025`` in your world.
-    - Punch the `2Winterfest Calendar - 2025`` to retrieve your prize.
+    - Buy a `2Winterfest Calendar - 2026`` from the store.
+    - Build the `2Winterfest Calendar - 2026`` in your world.
+    - Punch the `2Winterfest Calendar - 2026`` to retrieve your prize.
 
-    - `6NOTE: The Winterfest Calendar - 2025 is currently sold out!``
+    - `6NOTE: The Winterfest Calendar - 2026 is currently sold out!``
 - Id: Diamond_Provider
   Icon: ITEM_ID_DIAMOND_BLOCKS_MACHINE
   Info: |

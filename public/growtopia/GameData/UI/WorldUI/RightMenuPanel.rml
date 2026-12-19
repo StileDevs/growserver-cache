@@ -17,10 +17,10 @@ end
 	<body>
 		<div id="right_menu_panel">
 			<FeatureEnableFlag flag-id="EnableProfileHUD">
-				<div id="photoButton" class="menu-button photo-button enabled" onclick="onPhotoModeClick(element, event, document); OnEvent(event, 'on-screenshot'); closeActiveAuctionPanel(document);" />
+				<div id="photoButton" hotkey="hide_ui" class="menu-button photo-button enabled" onclick="onPhotoModeClick(element, event, document); OnEvent(event, 'on-screenshot'); closeActiveAuctionPanel(document);" />
 			</FeatureEnableFlag>
 			<div id="main_buttons">
-				<div id="MENU" class="menu-button menuopen-button" onclick="OnEvent(event, 'on-menu')"/>
+				<div id="MENU" hotkey="open_menu" class="menu-button menuopen-button" onclick="OnEvent(event, 'on-menu')"/>
 				<div id="CHAT" class="menu-button chat-button" onclick="OnEvent(event, 'on-chat')" data-model="ConsoleModel">
 					<div class="notification_circle" data-visible="ConsoleModel.NumUnreadMessages > 0">
 						<div class="notification_text">{{ConsoleModel.NumUnreadMessages}}</div>

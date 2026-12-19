@@ -1,0 +1,91 @@
+.window {
+    width: 80vw;
+}
+
+.window .bg {
+    overflow-y: auto;
+}
+
+.window .window-close-button
+{
+    display: none;
+}
+
+
+#ageselection-popup .slider-panel
+{
+    padding-top: 20dp;
+    padding-bottom: 0;
+}
+
+#ageselection-popup .slaider-descr
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+    vertical-align: middle;
+    margin-top: 10dp;
+    margin-bottom: 5dp;
+    padding-left: 12dp;
+}
+
+#ageselection-popup input.slider {
+    width: 100%;
+    height: 40dp;
+    margin-top: 20dp;
+    margin-bottom: 0dp;
+}
+
+/* Full track */
+#ageselection-popup input.slider slidertrack {
+    height: 4dp;
+    background-color: #303030;
+    border-radius: 0dp;
+    margin: 0;
+    padding-left: -4dp;
+    padding-right: -4dp;
+}
+
+/* Filled progress part */
+#ageselection-popup input.slider sliderprogress {
+    background-color: #ffffffff;
+    border-radius: 0dp;
+    margin: 0;
+}
+
+/* Draggable handle */
+#ageselection-popup input.slider sliderbar {
+    width: 40dp;
+    height: 40dp;
+    background-color: #00000000;
+    transform: translate(0%, -50%);
+    decorator: image("interface/slider_button.rttex" contain);
+}
+
+
+#ageselection-popup .error-message
+{
+    margin: 0;
+    height: 30dp;
+}
+
+#ageselection-popup  .button:disabled
+{
+    filter: grayscale(1) opacity(0.7) brightness(0.85);
+    sound-on-click: false;
+}
+
+#ageselection-popup .buttons-panel {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        font-size: 36dp;
+        margin-top: 0dp;
+        column-gap: 20dp;
+    }
+    
+#ageselection-popup #retry_button
+{
+   min-width: 200dp;
+}

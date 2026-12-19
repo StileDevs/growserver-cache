@@ -36,7 +36,7 @@
             <div class="button button-themed-colour" onclick="OnEvent(event, 'on-about')">
                 <span class="label">About</span>
             </div>
-            <div id="quit_button" class="button button-themed-colour" onclick="OnEvent(event, 'on-quit')">
+            <div id="quit_button" class="button button-themed-colour" onclick="OnEvent(event, 'on-quit')" actionkey="back">
                 <span class="label">Quit</span>
             </div>
         </div>

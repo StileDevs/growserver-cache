@@ -5538,4 +5538,46 @@
 			</BattleAnimation>
 	</Pet>
 
+
+	<Pet itemID="ITEM_ID_ICZE_CRYVERN">
+		<Name>"iCZE's Cryvern"</Name>
+		<SubName>"Cry"</SubName>
+		<EndName>"vern"</EndName>
+		<PowerName>"Chill out!"</PowerName>
+		<PowerDesc>"Freeze your teammate and blast their frozen body at the other team, hitting each for half your teammate's current health."</PowerDesc>
+		<Element>"WATER"</Element>
+		<Damage>0</Damage>
+		<Cooldown>30</Cooldown>
+		<PowerType>"SPECIAL"</PowerType>
+		<PowerFlags>8</PowerFlags>
+		<AnimType>"SHOOT"</AnimType>
+		<PowerParticle>186</PowerParticle>
+		<HitParticle>0</HitParticle>
+		<PowerParticleV2>0</PowerParticleV2>
+		<HitParticleV2>0</HitParticleV2>
+		<PowerSound>"audio/freeze.wav"</PowerSound>
+		<PowerHitSound>"audio/boom.wav"</PowerHitSound>
+		<Rarity>60</Rarity>
+		<EnableOnServer>true</EnableOnServer>
+					<BattleAnimation file="game/pets/p_cryvern.rttex" frameSize="64,64">
+				<Animation type="Idle" frameInterval="100">
+					<Frame>0,0</Frame>
+					<Frame>1,0</Frame>
+					<Frame>2,0</Frame>
+					<Frame>3,0</Frame>
+					<Frame>4,0</Frame>
+					<Frame>5,0</Frame>
+				</Animation>
+				<Animation type="Attack" frameInterval="100">
+					<Frame>0,1</Frame>
+				</Animation>
+				<Animation type="GetHit" frameInterval="100">
+					<Frame>0,1</Frame>
+				</Animation>
+				<Animation type="Dead" frameInterval="100">
+					<Frame>0,0</Frame>
+				</Animation>
+			</BattleAnimation>
+	</Pet>
+
 </BattlePets>

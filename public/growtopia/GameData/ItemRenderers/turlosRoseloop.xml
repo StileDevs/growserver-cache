@@ -211,12 +211,14 @@
         <IsWearing slot="SHOES">ITEM_ID_STAR_FIGHTER_REBEL_RAIDER</IsWearing>
         <IsWearing slot="SHOES">ITEM_ID_STAR_FIGHTER_IMPERIAL_ENFORCER</IsWearing>
       </StopIf>
-			<ContextUpdate type="SetTint" onState="Zombie.On">
-				<Set name="tint">111,217,45</Set>
-				<Set name="forceTint">true</Set>
-			</ContextUpdate>
-      <SpriteRender name="s_back" blend="PREMULTIPLIED_ALPHA" offset="-10,-18" useFixedRotation="true" fixedRotation="0"/>
-      <SpriteRender name="s_backGlow" blend="PREMULTIPLIED_ALPHA" offset="-10,-18" drawShadow="false" useFixedRotation="true" fixedRotation="0"/>
+      <ContextUpdate type="SetTint" onState="Zombie.On">
+        <Set name="tint">111,217,45</Set>
+        <Set name="forceTint">true</Set>
+      </ContextUpdate>
+      <SpriteRender name="s_back" blend="PREMULTIPLIED_ALPHA" offset="2,-14" useFixedRotation="true" fixedRotation="0"/>
+      <SpriteRender name="s_back" blend="PREMULTIPLIED_ALPHA" offset="-8,-18" useFixedRotation="true" fixedRotation="0"/>
+      <SpriteRender name="s_backGlow" blend="PREMULTIPLIED_ALPHA" offset="2,-14" drawShadow="false" useFixedRotation="true" fixedRotation="0"/>
+      <SpriteRender name="s_backGlow" blend="PREMULTIPLIED_ALPHA" offset="-8,-18" drawShadow="false" useFixedRotation="true" fixedRotation="0"/>
     </RenderBackArm>
 		<OnPunchUpdate>
 			<AvatarTransform class="Face">
